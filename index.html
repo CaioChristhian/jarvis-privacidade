@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aviso de privacidade do Jarvis na Alexa</title>
+<style>
+html { color-scheme: light dark; }
+body { margin: 0; font: 1rem/1.65 system-ui, sans-serif; overflow-wrap: anywhere; }
+main { max-width: 47rem; margin: auto; padding: 2.5rem 1.25rem; }
+h1, h2 { line-height: 1.2; }
+h2 { margin-top: 2rem; }
+li + li { margin-top: .75rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Aviso de privacidade do Jarvis na Alexa</h1>
+<p>Responsável pelo Jarvis <strong>Caio Christhian Lopes Silva</strong>. Contato para privacidade <strong><a href="mailto:caiochristhianz@gmail.com">caiochristhianz@gmail.com</a></strong>. Vigência a partir de <strong>17 de dezembro de 2026</strong>.</p>
+<h2>Como o Jarvis usa seus dados</h2>
+<p>O Jarvis é uma skill da Alexa em desenvolvimento para responder perguntas e testar o ditado e a consulta do resultado por voz. O responsável usa os dados para prestar essas funções, reconhecer o perfil habilitado para o ditado, impedir repetição de pedidos e acompanhar a disponibilidade do serviço.</p>
+<ul>
+<li><strong>Amazon Alexa.</strong> A Amazon recebe e processa o áudio falado ao Echo. O Jarvis recebe o texto reconhecido, a ação que a Alexa identificou, a data e os identificadores da requisição, da skill, da sessão, da conta e do aparelho. Quando a personalização está habilitada e a Alexa reconhece a voz, o pedido pode incluir o identificador do perfil. A gravação de áudio e o reconhecimento vocal ficam com a Amazon. A resposta em texto volta à Alexa para ser falada no aparelho. <a href="https://digprjsurvey.amazon.com/csad/help/node/201602230">Privacidade e histórico da Alexa</a> · <a href="https://developer.amazon.com/en-US/docs/alexa/custom-skills/add-personalization-to-your-skill.html#distinction-between-user-and-person-in-skill-requests">Personalização da Alexa</a></li>
+<li><strong>ngrok.</strong> A conexão HTTPS é recebida pelo ngrok, que encaminha pedidos e respostas entre a Alexa e o computador onde roda o Jarvis. O serviço do ngrok pode ler o conteúdo durante esse encaminhamento, inclusive os identificadores e campos de autenticação presentes no envelope. A configuração verificada mantém a captura de conteúdo e a exportação de logs desligadas. O ngrok informa retenção por 24 horas para metadados de tráfego do plano Free, como horário, endereço IP, rota e status da resposta. <a href="https://ngrok.com/docs/gateway/security-dev-productivity/what-data-ngrok-can-see">Dados de tráfego do ngrok</a> · <a href="https://ngrok.com/privacy">Política do ngrok</a></li>
+<li><strong>OpenAI Codex.</strong> Para gerar a resposta, a CLI autenticada envia a transcrição normalizada da pergunta ou do ditado e instruções da skill aos serviços da OpenAI. A seleção de modelo e esforço acompanha o pedido. Os identificadores da Alexa ficam na verificação local. A execução usa uma sessão isolada, com projeto vazio e ferramentas desativadas. Em contas ChatGPT individuais, o uso do conteúdo para melhoria de modelos depende dos controles da conta que opera a CLI. A retenção da OpenAI segue sua política e as configurações aplicáveis à conta. <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan">Controles de dados do Codex com ChatGPT</a> · <a href="https://openai.com/pt-BR/policies/br-privacy-policy/">Política da OpenAI no Brasil</a></li>
+</ul>
+<p>O ditado se destina a pedidos de texto de baixo risco. Use exemplos fictícios ou públicos. A resposta é falada no ambiente do Echo e pode ser ouvida por pessoas próximas.</p>
+<h2>O que fica armazenado no computador</h2>
+<ul>
+<li>O serviço guarda um resumo criptográfico dos identificadores da skill, conta e aparelho e a data do pareamento até a revogação local. Guarda também resumos dos IDs das requisições para impedir reenvios e horários das tentativas do diálogo diário para controlar o uso. A deduplicação usa uma janela de 150 segundos e os horários de tentativas são utilizados em uma janela de 24 horas. Registros vencidos são limpos em operações posteriores.</li>
+<li>Durante um cadastro de Voice ID, a conta e o identificador do perfil reconhecido são gravados em arquivo privado. Após a conferência, a configuração do ditado guarda o identificador do perfil autorizado para nas próximas falas aceitar o envio e a leitura só daquele perfil no aparelho pareado.</li>
+<li>Quando o ditado está habilitado, a fila privada guarda a transcrição enquanto o pedido aguarda execução. Ela apaga o texto quando o executor assume o pedido. A entrada vencida é limpa na próxima limpeza. O resultado pronto fica disponível para o perfil autorizado por até 15 minutos a partir do pedido, ou até um novo ditado o substituir. A limpeza ocorre periodicamente enquanto o serviço está ativo e ao reiniciar.</li>
+<li>A conversa comum processa uma pergunta por vez. Se o recurso experimental de contexto for habilitado, o computador mantém até três turnos recentes em memória na sessão do Echo pareado e os envia ao Codex junto da pergunta atual para interpretar referências. O contexto expira após 60 segundos de inatividade ou quando a sessão termina. O ditado usa seu próprio pedido isolado.</li>
+</ul>
+<h2>Como interromper o uso ou pedir remoção</h2>
+<p>No app Alexa, você pode desligar <strong>Personalizar skills</strong> no seu Voice ID. Isso interrompe o envio de solicitações personalizadas para o perfil e, consequentemente, o acesso ao ditado. Em <strong>Privacidade da Alexa → Revisar histórico de voz</strong>, você pode consultar e apagar gravações e transcrições mantidas pela Amazon, conforme as opções da conta. <a href="https://developer.amazon.com/pt-BR/docs/alexa/custom-skills/test-troubleshoot-personalization.html#manage-skill-personalization-as-a-skill-user">Preferências de personalização da Alexa</a> · <a href="https://digprjsurvey.amazon.com/csad/help/node/201602230">Histórico da Alexa</a></p>
+<p>Use o contato acima para solicitar confirmação, acesso, correção ou remoção de dados do Jarvis, conforme os direitos aplicáveis. A revogação local encerra o serviço e limpa o pareamento e a fila de ditado. A retirada do perfil também inclui apagar o arquivo temporário de cadastro e retirar o identificador da configuração privada. Registros técnicos existentes e cópias locais serão verificados no atendimento do pedido. A exclusão local se aplica aos dados do computador do Jarvis. Para exercer direitos sobre dados mantidos pelos prestadores, consulte os canais e controles indicados em seus avisos. <a href="https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados-1/direito-dos-titulares">Direitos do titular de dados</a> · <a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt">Controles de dados do ChatGPT</a></p>
+<p>Esta página é hospedada no GitHub Pages. O GitHub registra o endereço IP das visitas para fins de segurança. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">Dados de visitas no GitHub Pages</a></p>
+</main>
+</body>
+</html>
